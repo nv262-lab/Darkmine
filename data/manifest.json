@@ -1,0 +1,31 @@
+{
+  "generator": "DARKMINE synthetic dataset",
+  "seed": 42,
+  "scale": 0.01,
+  "date_range": [
+    "2024-07-09T00:00:00",
+    "2025-12-31T00:00:00"
+  ],
+  "counts": {
+    "forum_posts": 23000,
+    "marketplace_listings": 8470,
+    "irc_logs": 1560,
+    "organizations": 312,
+    "personas": 4360,
+    "infrastructure_nodes": 1247,
+    "collaboration_nodes": 4360,
+    "collaboration_edges": 12375,
+    "confirmed_ops": 94
+  },
+  "paper_reference_counts": {
+    "forum_posts": 2300000,
+    "marketplace_listings": 847000,
+    "irc_logs": 156000,
+    "communities": 15,
+    "organizations": 312,
+    "infra_nodes": 1247,
+    "months": 18,
+    "confirmed_ops": 94
+  },
+  "note": "Fully synthetic. No real dark-web data scraped or reproduced."
+}

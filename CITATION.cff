@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+title: DARKMINE Research Benchmark
+message: >-
+  If you use this benchmark, please cite it as below, and cite the
+  related paper listed under "references".
+type: dataset
+authors:
+  - family-names: Jammula
+    given-names: Usha Ratnam
+  - family-names: Vummaneni
+    given-names: Naga Sujitha
+year: 2026
+license: CC-BY-4.0
+notes: >-
+  Reproducible research benchmark. The data is programmatically generated to
+  mirror the structure and reported statistics of the corpus described in the
+  related paper; it is not the original evaluation data used in that paper, which
+  is restricted and cannot be released publicly.
+references:
+  - type: conference-paper
+    title: >-
+      DARKMINE: Deep Learning for Dark Web Threat Intelligence - Anonymous
+      Attack Infrastructure Attribution and Criminal Organization Detection
+    authors:
+      - family-names: Jammula
+        given-names: Usha Ratnam
+      - family-names: Vummaneni
+        given-names: Naga Sujitha
+    collection-title: >-
+      2026 14th International Symposium on Digital Forensics and Security (ISDFS)
+    conference:
+      name: >-
+        2026 14th International Symposium on Digital Forensics and Security (ISDFS)
+      city: Boston
+      region: Massachusetts
+      country: US
+    year: 2026
+    start: 1
+    end: 6
+    publisher:
+      name: IEEE
+    doi: 10.1109/ISDFS69419.2026.11458972
